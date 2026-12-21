@@ -73,6 +73,7 @@
 - [chnode](https://github.com/tkareine/chnode) - A lightweight Node.js version switcher that allows for auto-switching by updating the PATH, inspired by chruby.
 - [pnpm](https://github.com/pnpm/pnpm) - A fast and disk space efficient package manager that can also manage Node.js versions via it's env command.
 - [nvm-rust](https://github.com/beeequeue/nvm-rust) - A cross platform Node.js version manager made in Rust.
+- [Corepack](https://github.com/nodejs/corepack) - A tool from the Node.js project that manages package manager (npm, pnpm, Yarn) versions on a per-project basis via the `packageManager` field. Bundled with Node.js from 16.9 until unbundled in Node 25.
 
 ### Ruby
 
